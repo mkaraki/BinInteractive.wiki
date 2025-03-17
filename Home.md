@@ -9,7 +9,7 @@
 ```
 1::00000016> command you type
 ^  ~~~~~~~^
-Command # |
+Cmd No.   |
 Current Position (hex)
 ```
 
