@@ -69,3 +69,22 @@ This may not work on some platforms.
 read().magic // Guess file type with libmagic (similar to the `file` command)
 read().file // Same
 ```
+
+### Bytes.stencil
+
+Stencil feature will try to decode the remaining bytes with a IStencil interface.
+This is experimental and may not work well.
+
+```cs
+read().stencil("png") // Decode remaining bytes as a PNG image and show description of each chunk.
+```
+
+## Configuration
+
+```cs
+config.BitmapWidth = 48; // Set the width of bitmap images.
+config.HexWidth = 16; // Set the number of bytes per line in hex view.
+config.ColoredHex = BinInteractive.ColoredHex.Normal; // Set the color scheme for hex view. Options: Normal, Ascii, Disabled.
+config.OmitAsciiFromHex = false; // Omit the ASCII column in hex view.
+config.OverrideHexViewEncoding = "ascii"; // (Not recommended) Change encoding to use for the ASCII column in hex view. Options: ascii, utf8, utf16, wide, utf32.
+```
